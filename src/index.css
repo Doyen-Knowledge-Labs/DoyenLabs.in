@@ -1,0 +1,19 @@
+/* 1. Import all of Tailwind's styles */
+@import "tailwindcss";
+
+/* 2. Define our brand colors as CSS variables */
+:root {
+  --doyen-blue: #3D5A80;
+  --doyen-gunmetal: #293241;
+  --doyen-powder: #98C1D9;
+  --doyen-cyan: #E0FBFC;
+  --doyen-coral: #EE6C4D; /* Our key accent color */
+}
+
+/* 3. Apply our base styles using those variables */
+@layer base {
+  body {
+    background-color: white;
+    color: var(--doyen-gunmetal); /* This will work! */
+  }
+}
